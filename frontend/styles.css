@@ -302,8 +302,8 @@ label {
 
 .nav-logo {
   margin: 0;
-  font-size: 1.5rem;
-  color: var(--white);
+  height: 50px;
+  width: auto;
 }
 
 .nav-menu {
